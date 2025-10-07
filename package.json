@@ -1,0 +1,34 @@
+{
+  "name": "concat-strings",
+  "version": "1.0.0",
+  "description": "A simple Node.js module for concatenating strings with various options and error handling",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js",
+    "prepublishOnly": "npm test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mattesja/concat-strings.git"
+  },
+  "keywords": [
+    "concat"
+  ],
+  "author": {
+    "name": "mattesja",
+    "url": "https://github.com/mattesja"
+  },
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mattesja/concat-strings/issues"
+  },
+  "homepage": "https://github.com/mattesja/concat-strings#readme",
+  "engines": {
+    "node": ">=12.0.0"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ]
+}
